@@ -1,0 +1,64 @@
+Quantum Fix is a free point of sale for phone, tablet and computer repair shops. It works fully offline: job cards, devices, customers, spare parts and phones for sale stay in a database on your phone, tablet or PC, and one shop PC can serve all your devices on the Wi-Fi. Arabic and English, for the screens and for every printout.
+
+DEVICE INTAKE
+• Find the device by its IMEI or serial number, or add it with the brand, model, storage and colour; IMEIs are checked as you type or scan them
+• Phones, tablets, laptops, desktops, watches, consoles and printers, each with its own test list: OK, fault or not tested
+• The customer's complaint, with common faults one tap away, battery health, powers on, liquid damage and the passcode
+• The accessories handed in (charger, case, SIM, memory card, bag) and the state of the device
+• The customer's consent to data loss, the shelf, the technician and the promised time
+• A printed intake receipt with the terms, the signature line and a QR code to follow the repair
+
+JOB CARDS
+• Received, diagnosis, waiting approval, in repair, waiting parts, ready and delivered
+• Late and urgent devices first; find a job by its number, tracking code, IMEI or serial
+• Spare parts and repairs on each job, with the technician who did the work
+• Comeback jobs linked to the first one, for work under warranty
+• "Can't be repaired": the device goes back with the check fee only
+
+QUOTES THE CUSTOMER APPROVES
+• Send the quote by WhatsApp or print it, then mark each line approved or declined
+• On the shop's Wi-Fi the customer opens the status page, follows the repair and approves the quote on their own phone
+• The invoice takes only the approved lines
+
+DEVICE AND ACCESSORY SALES
+• Sell new and used phones by IMEI: scan the IMEI and that very phone goes on the invoice, with its own warranty
+• Phones bought from a supplier come into stock with their IMEIs
+• Buy used devices from customers: ID number, grade, battery health and checks, paid in cash, by transfer or as credit for a new phone, with a buy receipt the seller signs
+• Look up any IMEI: in stock, sold to whom, or in for repair
+• Chargers, cables, cases and other accessories at the counter
+
+SPARE PARTS
+• Screens, batteries, charging ports, SSDs, RAM and more by part number, brand and the models they fit
+• Cost, stock and a low-stock warning, and purchases from your suppliers
+• Warranty in days or months on any part, repair or device
+• A sample price list to start with, in Arabic or English
+
+PRINTING
+• 80 mm or 58 mm thermal receipts with the logo
+• Intake receipts, A4 job cards and quotes with the customer's signature line
+• Device labels, A4 tax invoices and customer statements
+• Direct printing to a network receipt printer, with the cash drawer
+
+SEVERAL DEVICES
+• Turn on the shop server on the Windows PC
+• The counter, technicians' tablets and phones connect by scanning a code
+• Every device sees the same job cards, devices, stock and price list
+
+STAFF
+• Managers, front desk, hardware, software and board-level technicians, cashiers and drivers, with hours, salary and commission
+
+SAUDI ARABIA (ZATCA)
+• Tax invoices with the QR code
+• Phase 2 (Fatoora): sign and report each invoice, and a credit note when one is voided
+
+REPORTS
+• Job cards, work done, technicians, devices, IMEI stock, bookings, staff, customers, sales, parts profit, tax, expenses, purchases, balances and stock, with PDF export
+
+ALSO
+• WhatsApp messages when a device is received, the quote is ready, the device is ready, or maintenance is due
+• Bookings for drop-offs, pickups and deliveries
+• Prepaid credit and trade-in credit on the customer's account
+• Backup and restore of the whole database to one file
+• No account, no ads, no tracking
+
+Need branches, accounting or more users? See Quantum Billing, from the same team.
