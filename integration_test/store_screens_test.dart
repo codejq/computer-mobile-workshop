@@ -15,7 +15,10 @@ import 'package:repair_workshop/workshop.dart';
 import 'package:repair_workshop/samples.dart';
 import 'package:repair_workshop/screens/job_form.dart';
 import 'package:repair_workshop/screens/jobs.dart';
+import 'package:repair_workshop/screens/appointments.dart';
 import 'package:repair_workshop/screens/gadgets.dart';
+import 'package:repair_workshop/screens/products.dart';
+import 'package:repair_workshop/screens/reports.dart';
 import 'package:repair_workshop/screens/sell.dart';
 import 'package:repair_workshop/screens/units.dart';
 import 'package:repair_workshop/update_check.dart';
@@ -244,14 +247,6 @@ void main() {
       await settle();
     }
 
-    Future<bool> open(String label) async {
-      final f = find.text(label);
-      if (f.evaluate().isEmpty) return false;
-      await t.tap(f.last);
-      await settle();
-      return true;
-    }
-
     await shot('home');
     await push(const JobsScreen());
     await shot('jobs');
@@ -276,13 +271,14 @@ void main() {
     await push(SellScreen(customer: owner));
     await shot('counter_sale');
     await home();
-    for (final (k, name) in [
-      ('schedule', 'schedule'),
-      ('products', 'price_list'),
-      ('reports', 'reports'),
-    ]) {
-      if (await open(tr(k))) await shot(name);
-      await home();
-    }
+    await push(const AppointmentsScreen());
+    await shot('schedule');
+    await home();
+    await push(const ProductsScreen());
+    await shot('price_list');
+    await home();
+    await push(const ReportsScreen());
+    await shot('reports');
+    await home();
   });
 }
